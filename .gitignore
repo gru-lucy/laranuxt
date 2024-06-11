@@ -8,7 +8,6 @@
 /storage/*.key
 storage/debugbar
 /vendor
-.env
 .env.backup
 .phpunit.result.cache
 Homestead.json
@@ -21,8 +20,6 @@ _ide_helper_models.php
 
 # Laravel Vapor
 .vapor/
-.env.production
-.env.staging
 
 
 ## Nuxt.js
@@ -90,7 +87,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 
 # nuxt.js build output
 .output
@@ -110,3 +106,4 @@ sw.*
 
 # Vim swap files
 *.swp
+config.bat
